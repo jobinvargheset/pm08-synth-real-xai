@@ -1,5 +1,7 @@
 # Synthetic-to-real transfer of model and explanation rankings in predictive maintenance
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25206507.svg)](https://doi.org/10.5281/zenodo.25206507)
+
 Code, analysis plan, per-run output and result tables. Author: Jobin Varghese (Villa College).
 
 Many studies compare and explain failure classifiers on AI4I 2020, a synthetic benchmark. This study asks whether the model rankings found there hold on real data: MetroPT-3 (air compressor of a metro train) and a hydraulic test rig. Six models are ranked by accuracy (AUPRC), by how faithful their SHAP explanations are, and by how stable those explanations are across training seeds.
