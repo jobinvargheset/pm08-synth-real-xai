@@ -1,0 +1,69 @@
+fact,item,detail,value
+rule mismatches,S2_HDF,,0.0
+rule mismatches,S3_PWF,,0.0
+rule mismatches,S4_OSF,,0.0
+S_seed,S1_any DT split 1,,1.0
+distinct top features over 10 seeds,S1_any DT split 1,Torque,1.0
+smallest share of the top feature,S1_any DT split 1,,0.2937000095844269
+largest share of the top feature,S1_any DT split 1,,0.366100013256073
+S_seed,S1_any DT split 2,,1.0
+distinct top features over 10 seeds,S1_any DT split 2,Torque,1.0
+smallest share of the top feature,S1_any DT split 2,,0.3255999982357025
+largest share of the top feature,S1_any DT split 2,,0.32580000162124634
+S_seed,S1_any DT split 3,,1.0
+distinct top features over 10 seeds,S1_any DT split 3,Torque,1.0
+smallest share of the top feature,S1_any DT split 3,,0.36910000443458557
+largest share of the top feature,S1_any DT split 3,,0.37299999594688416
+S_seed,S1_any MLP split 1,,0.9258999824523926
+distinct top features over 10 seeds,S1_any MLP split 1,Air temp.; Torque,2.0
+smallest share of the top feature,S1_any MLP split 1,,0.2468000054359436
+largest share of the top feature,S1_any MLP split 1,,0.2816999852657318
+S_seed,S1_any MLP split 2,,0.8578000068664551
+distinct top features over 10 seeds,S1_any MLP split 2,Torque,1.0
+smallest share of the top feature,S1_any MLP split 2,,0.289000004529953
+largest share of the top feature,S1_any MLP split 2,,0.4472000002861023
+S_seed,S1_any MLP split 3,,0.8133000135421753
+distinct top features over 10 seeds,S1_any MLP split 3,Torque,1.0
+smallest share of the top feature,S1_any MLP split 3,,0.2630999982357025
+largest share of the top feature,S1_any MLP split 3,,0.475600004196167
+S_seed,R2_cooler DT split 1,,0.7631000280380249
+distinct top features over 10 seeds,R2_cooler DT split 1,CP_mean,1.0
+smallest share of the top feature,R2_cooler DT split 1,,0.9718999862670898
+largest share of the top feature,R2_cooler DT split 1,,0.9952999949455261
+S_seed,R2_cooler DT split 2,,0.12999999523162842
+distinct top features over 10 seeds,R2_cooler DT split 2,PS5_mean; PS6_mean; FS2_mean; CE_mean; CP_mean,5.0
+smallest share of the top feature,R2_cooler DT split 2,,1.0
+largest share of the top feature,R2_cooler DT split 2,,1.0
+smallest |r| between the top features,R2_cooler DT split 2,,0.877
+S_seed,R2_cooler DT split 3,,0.34790000319480896
+distinct top features over 10 seeds,R2_cooler DT split 3,CE_mean; CP_mean,2.0
+smallest share of the top feature,R2_cooler DT split 3,,0.9810000061988831
+largest share of the top feature,R2_cooler DT split 3,,1.0
+smallest |r| between the top features,R2_cooler DT split 3,,0.974
+S_seed,R2_cooler MLP split 1,,0.22110000252723694
+distinct top features over 10 seeds,R2_cooler MLP split 1,FS2_mean; TS1_mean; TS2_sd; TS3_mean; TS4_mean; VS1_mean,6.0
+smallest share of the top feature,R2_cooler MLP split 1,,0.07100000232458115
+largest share of the top feature,R2_cooler MLP split 1,,0.11640000343322754
+smallest |r| between the top features,R2_cooler MLP split 1,,0.762
+S_seed,R2_cooler MLP split 2,,0.2084999978542328
+distinct top features over 10 seeds,R2_cooler MLP split 2,PS5_mean; TS1_sd; TS2_mean; TS2_sd; TS3_mean; CP_mean,6.0
+smallest share of the top feature,R2_cooler MLP split 2,,0.06960000097751617
+largest share of the top feature,R2_cooler MLP split 2,,0.13449999690055847
+smallest |r| between the top features,R2_cooler MLP split 2,,0.642
+S_seed,R2_cooler MLP split 3,,0.5457000136375427
+distinct top features over 10 seeds,R2_cooler MLP split 3,PS5_mean; FS2_mean; TS1_mean; TS2_mean; TS3_mean; TS4_mean,6.0
+smallest share of the top feature,R2_cooler MLP split 3,,0.07050000131130219
+largest share of the top feature,R2_cooler MLP split 3,,0.09380000084638596
+smallest |r| between the top features,R2_cooler MLP split 3,,0.98
+explained rows (ET),S3_PWF,,1536.0
+"mean sum of SHAP, failures",S3_PWF,,0.6990000009536743
+"mean sum of SHAP, no failure",S3_PWF,,-0.007000000216066837
+failures explained,S3_PWF low power,,90.0
+median sum of SHAP,S3_PWF low power,,0.899
+share with sum below 0.1,S3_PWF low power,,0.133
+failures explained,S3_PWF high power,,152.0
+median sum of SHAP,S3_PWF high power,,0.751
+share with sum below 0.1,S3_PWF high power,,0.02
+explained rows (ET),S4_OSF,,1536.0
+"mean sum of SHAP, failures",S4_OSF,,0.5600000023841858
+"mean sum of SHAP, no failure",S4_OSF,,-0.004000000189989805

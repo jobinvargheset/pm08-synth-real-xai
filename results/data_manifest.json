@@ -1,0 +1,135 @@
+{
+ "created": "2026-12-11 14:57:34",
+ "smoke": false,
+ "ai4i2020.csv": {
+  "source": "/kaggle/working/pm08_work/raw/ai4i2020.zip!ai4i2020.csv",
+  "sha256": "dc6630cd9b1f0f853922fad78a1b6436570d3f1ec863f1dd5c4340ac56bc8a8e",
+  "expected": "dc6630cd9b1f0f853922fad78a1b6436570d3f1ec863f1dd5c4340ac56bc8a8e",
+  "match": true
+ },
+ "ai4i_info": {
+  "rows": 10000,
+  "tool_episodes": 120,
+  "positives": {
+   "S1_any": 339,
+   "S2_HDF": 115,
+   "S3_PWF": 95,
+   "S4_OSF": 98,
+   "S5_TWF": 46
+  }
+ },
+ "hydraulic_info": {
+  "cycles": 2205,
+  "setting_episodes": 194,
+  "source": "/kaggle/working/pm08_work/raw/hydraulic.zip!PS1.txt",
+  "positives": {
+   "R2_cooler": 732,
+   "R3_valve": 360,
+   "R4_pump": 492,
+   "R5_accum": 808
+  },
+  "stable_flag_counts": {
+   "0": 1449,
+   "1": 756
+  }
+ },
+ "metropt_info": {
+  "raw_rows": 1516948,
+  "windows": 25256,
+  "source": "/kaggle/working/pm08_work/raw/metropt3.zip!MetroPT3(AirCompressor).csv",
+  "positives": 546,
+  "windows_per_block": {
+   "-1": 3552,
+   "0": 8134,
+   "1": 2750,
+   "2": 3070,
+   "3": 7750
+  },
+  "positives_per_block": {
+   "-1": 0,
+   "0": 156,
+   "1": 52,
+   "2": 298,
+   "3": 40
+  }
+ },
+ "files": {
+  "ai4i2020.zip": {
+   "path": "/kaggle/working/pm08_work/raw/ai4i2020.zip",
+   "bytes": 522170,
+   "sha256": "f601f14294bcf190f9d720676b7f0aea46a26cde9ab8ebc7b4f8174d9d26b252"
+  },
+  "hydraulic.zip": {
+   "path": "/kaggle/working/pm08_work/raw/hydraulic.zip",
+   "bytes": 76601704,
+   "sha256": "24128aad2ee45eea7e6b63ebbd9992cdf25d0483a2cebefbfc13bc69079af1f2"
+  },
+  "metropt3.zip": {
+   "path": "/kaggle/working/pm08_work/raw/metropt3.zip",
+   "bytes": 218381995,
+   "sha256": "aab991a970e58210de853bb8078ce0e63abb4d9412fdc5c79792dae3d8e1721a"
+  }
+ },
+ "tasks": {
+  "S1_any": {
+   "n": 10000,
+   "M": 6,
+   "pos": 339,
+   "groups": 120
+  },
+  "S2_HDF": {
+   "n": 10000,
+   "M": 6,
+   "pos": 115,
+   "groups": 120
+  },
+  "S3_PWF": {
+   "n": 10000,
+   "M": 6,
+   "pos": 95,
+   "groups": 120
+  },
+  "S4_OSF": {
+   "n": 10000,
+   "M": 6,
+   "pos": 98,
+   "groups": 120
+  },
+  "S5_TWF": {
+   "n": 10000,
+   "M": 6,
+   "pos": 46,
+   "groups": 120
+  },
+  "R2_cooler": {
+   "n": 2205,
+   "M": 34,
+   "pos": 732,
+   "groups": 194
+  },
+  "R3_valve": {
+   "n": 2205,
+   "M": 34,
+   "pos": 360,
+   "groups": 194
+  },
+  "R4_pump": {
+   "n": 2205,
+   "M": 34,
+   "pos": 492,
+   "groups": 194
+  },
+  "R5_accum": {
+   "n": 2205,
+   "M": 34,
+   "pos": 808,
+   "groups": 194
+  },
+  "R1_metropt": {
+   "n": 25256,
+   "M": 30,
+   "pos": 546,
+   "groups": 5
+  }
+ }
+}

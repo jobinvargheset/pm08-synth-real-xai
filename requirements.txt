@@ -1,0 +1,11 @@
+# versions of the full run (Python 3.13)
+numpy==2.1.3
+pandas==2.3.3
+scikit-learn==1.6.1
+lightgbm==4.6.0
+shap==0.54.1
+scipy
+matplotlib
+scikit-posthocs
+tabulate
+nbformat  # only for kaggle/make_notebook.py

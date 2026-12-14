@@ -1,0 +1,25 @@
+{
+  "upload_type": "software",
+  "title": "Code for: Synthetic-to-real transfer of model and explanation rankings in predictive maintenance",
+  "description": "Code, analysis plan, log of deviations, per-run output and result tables of a study that asks whether model rankings by accuracy, SHAP faithfulness and SHAP stability found on the synthetic AI4I 2020 benchmark hold on real predictive-maintenance data (MetroPT-3 and a hydraulic test rig). The datasets are not included; scripts download them from the UCI Machine Learning Repository.",
+  "creators": [
+    {
+      "name": "Varghese, Jobin",
+      "affiliation": "Villa College",
+      "orcid": "0000-0001-6770-6014"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "predictive maintenance",
+    "synthetic data",
+    "explainable artificial intelligence",
+    "SHAP",
+    "benchmarking",
+    "model selection",
+    "AI4I 2020",
+    "MetroPT-3"
+  ],
+  "language": "eng"
+}

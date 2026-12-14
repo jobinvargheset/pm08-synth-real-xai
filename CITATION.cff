@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Code for: Synthetic-to-real transfer of model and explanation rankings in predictive maintenance"
+type: software
+license: MIT
+version: "1.0.0"
+authors:
+  - family-names: "Varghese"
+    given-names: "Jobin"
+    orcid: "https://orcid.org/0000-0001-6770-6014"
+    affiliation: "Villa College"
+repository-code: "https://github.com/jobinvargheset/pm08-synth-real-xai"
+keywords:
+  - "predictive maintenance"
+  - "synthetic data"
+  - "explainable artificial intelligence"
+  - "SHAP"
+  - "benchmarking"
+  - "model selection"
+  - "AI4I 2020"
+  - "MetroPT-3"

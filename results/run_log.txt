@@ -1,0 +1,44 @@
+14:57:34 load_ai4i 0s
+14:57:55 load_hydraulic 21s
+14:58:01 load_metropt 5s
+14:58:02 prepared 10 tasks, 1080 jobs
+14:58:03 run: 0 done, 1080 to do, 4 processes, guard 11.0 h
+15:03:37 progress ok=14 failed=0 stopped-by-guard=0 / 1080
+15:08:37 progress ok=34 failed=0 stopped-by-guard=0 / 1080
+15:13:44 progress ok=75 failed=0 stopped-by-guard=0 / 1080
+15:18:46 progress ok=114 failed=0 stopped-by-guard=0 / 1080
+15:23:52 progress ok=161 failed=0 stopped-by-guard=0 / 1080
+15:28:59 progress ok=222 failed=0 stopped-by-guard=0 / 1080
+15:34:03 progress ok=276 failed=0 stopped-by-guard=0 / 1080
+15:39:08 progress ok=309 failed=0 stopped-by-guard=0 / 1080
+15:44:55 progress ok=365 failed=0 stopped-by-guard=0 / 1080
+15:50:02 progress ok=387 failed=0 stopped-by-guard=0 / 1080
+15:55:03 progress ok=425 failed=0 stopped-by-guard=0 / 1080
+16:00:59 progress ok=443 failed=0 stopped-by-guard=0 / 1080
+16:06:02 progress ok=461 failed=0 stopped-by-guard=0 / 1080
+16:11:32 progress ok=492 failed=0 stopped-by-guard=0 / 1080
+16:16:34 progress ok=512 failed=0 stopped-by-guard=0 / 1080
+16:21:39 progress ok=519 failed=0 stopped-by-guard=0 / 1080
+16:26:59 progress ok=549 failed=0 stopped-by-guard=0 / 1080
+16:33:20 progress ok=581 failed=0 stopped-by-guard=0 / 1080
+16:38:38 progress ok=589 failed=0 stopped-by-guard=0 / 1080
+16:43:53 progress ok=606 failed=0 stopped-by-guard=0 / 1080
+16:48:54 progress ok=630 failed=0 stopped-by-guard=0 / 1080
+16:54:00 progress ok=652 failed=0 stopped-by-guard=0 / 1080
+17:01:00 progress ok=657 failed=0 stopped-by-guard=0 / 1080
+17:06:34 progress ok=666 failed=0 stopped-by-guard=0 / 1080
+17:12:02 progress ok=675 failed=0 stopped-by-guard=0 / 1080
+17:17:05 progress ok=685 failed=0 stopped-by-guard=0 / 1080
+17:22:24 progress ok=696 failed=0 stopped-by-guard=0 / 1080
+17:27:26 progress ok=706 failed=0 stopped-by-guard=0 / 1080
+17:33:08 progress ok=717 failed=0 stopped-by-guard=0 / 1080
+17:38:09 progress ok=782 failed=0 stopped-by-guard=0 / 1080
+17:43:09 progress ok=818 failed=0 stopped-by-guard=0 / 1080
+17:48:13 progress ok=882 failed=0 stopped-by-guard=0 / 1080
+17:53:26 progress ok=953 failed=0 stopped-by-guard=0 / 1080
+17:58:51 progress ok=1013 failed=0 stopped-by-guard=0 / 1080
+18:04:13 progress ok=1025 failed=0 stopped-by-guard=0 / 1080
+18:09:19 progress ok=1044 failed=0 stopped-by-guard=0 / 1080
+18:14:45 progress ok=1065 failed=0 stopped-by-guard=0 / 1080
+18:19:26 run finished: {'ok': 1080, 'failed': 0, 'time': 0, 'skip': 0}
+18:45:42 analysis written: /kaggle/working/pm08_work/results/SUMMARY.md
